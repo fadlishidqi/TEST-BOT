@@ -1,0 +1,21 @@
+# Ignore all files
+*
+
+# Ignore all bytecode files
+*.pyc
+
+# But not these files
+!.env
+!.gitignore
+!Pipfile
+!Pipfile.lock
+!get-coupon.py
+!README.md
+!requirements.txt
+
+# Include helper.py in helper folder
+!helper/
+!helper/helper.py
+!helper/offsetCheck.py
+
+# Somehow helper.py is also excluded if the folder itself is not negated.
